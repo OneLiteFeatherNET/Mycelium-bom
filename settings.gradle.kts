@@ -11,7 +11,7 @@ dependencyResolutionManagement {
             version("adventure", "5.2.0")
             version("junit.bom", "6.1.3")
             version("mockito", "5.25.0")
-            version("cyano", "0.7.9")
+            version("cyano", "0.8.0")
             version("cyclonedx", "3.6.1")
 
             library("minestom","net.minestom", "minestom").versionRef("minestom")
