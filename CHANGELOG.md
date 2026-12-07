@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.9.0](https://github.com/OneLiteFeatherNET/Mycelium-bom/compare/1.8.11...1.9.0) (2026-12-07)
+
+
+### Features
+
+* **deps:** update Minestom to 2026.12.07a-26.3 ([ea8606c](https://github.com/OneLiteFeatherNET/Mycelium-bom/commit/ea8606cb30d0521ac9b2433bc9801c126e998ffc))
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:cyano to v0.8.0 ([#190](https://github.com/OneLiteFeatherNET/Mycelium-bom/issues/190)) ([0e3430f](https://github.com/OneLiteFeatherNET/Mycelium-bom/commit/0e3430f9b52b61aa4e8833eb4531c4bda0d35eb0))
+
 ## [1.8.11](https://github.com/OneLiteFeatherNET/Mycelium-bom/compare/1.8.10...1.8.11) (2026-12-07)
 
 
