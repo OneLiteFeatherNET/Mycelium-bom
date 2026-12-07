@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.11](https://github.com/OneLiteFeatherNET/Mycelium-bom/compare/1.8.10...1.8.11) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:cyano to v0.7.9 ([#187](https://github.com/OneLiteFeatherNET/Mycelium-bom/issues/187)) ([068f880](https://github.com/OneLiteFeatherNET/Mycelium-bom/commit/068f88052191f328a440f00bceef2fd78eaab3a5))
+
 ## [1.8.10](https://github.com/OneLiteFeatherNET/Mycelium-bom/compare/1.8.9...1.8.10) (2026-12-07)
 
 
