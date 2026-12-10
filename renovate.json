@@ -12,6 +12,15 @@
         "patch"
       ],
       "automerge": true
+    },
+    {
+      "description": "Minestom: Wechsel der Minecraft-Version (z.B. -26.3 -> -26.4) als feat committen",
+      "matchPackageNames": ["net.minestom:minestom"],
+      "matchJsonata": [
+        "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
+      ],
+      "semanticCommitType": "feat",
+      "groupName": null
     }
   ]
 }
