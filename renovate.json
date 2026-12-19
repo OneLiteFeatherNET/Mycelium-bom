@@ -14,8 +14,10 @@
       "automerge": true
     },
     {
-      "description": "Minestom: Wechsel der Minecraft-Version (z.B. -26.3 -> -26.4) als feat committen",
-      "matchPackageNames": ["net.minestom:minestom"],
+      "matchPackageNames": [
+        "net.minestom:minestom"
+      ],
+      "versioning": "regex:^(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})(?<prerelease>[a-zA-Z]?)-(?<build>\\d+)\\.(?<revision>\\d+)$",
       "matchJsonata": [
         "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
       ],
