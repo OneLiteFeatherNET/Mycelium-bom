@@ -7,7 +7,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("libs") {
-            version("minestom", "2026.12.07b-26.3")
+            version("minestom", "2026.12.17a-26.4.1")
             version("adventure", "5.2.0")
             version("junit.bom", "6.1.3")
             version("mockito", "5.25.0")
