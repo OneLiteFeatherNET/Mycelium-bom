@@ -14,15 +14,20 @@
       "automerge": true
     },
     {
-      "matchPackageNames": [
-        "net.minestom:minestom"
-      ],
-      "versioning": "regex:^(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})(?<prerelease>[a-zA-Z]?)-(?<build>\\d+)\\.(?<revision>\\d+)$",
-      "matchJsonata": [
-        "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
-      ],
-      "semanticCommitType": "feat",
-      "groupName": null
+      "packageRules": [
+        {
+          "matchPackageNames": ["net.minestom:minestom"],
+          "versioning": "regex:^(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})(?<prerelease>[a-zA-Z]?)-(?<build>\\d+)\\.(?<revision>\\d+)$"
+        },
+        {
+          "matchPackageNames": ["net.minestom:minestom"],
+          "matchJsonata": [
+            "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
+          ],
+          "semanticCommitType": "feat",
+          "groupName": null
+        }
+      ]
     }
   ]
 }
