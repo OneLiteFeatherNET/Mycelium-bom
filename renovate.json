@@ -6,28 +6,22 @@
   ],
   "packageRules": [
     {
-      "matchUpdateTypes": [
-        "major",
-        "minor",
-        "patch"
-      ],
+      "matchUpdateTypes": ["major", "minor", "patch"],
       "automerge": true
     },
     {
-      "packageRules": [
-        {
-          "matchPackageNames": ["net.minestom:minestom"],
-          "versioning": "regex:^(?<major>\\d{4})\\.(?<minor>\\d{2})\\.(?<patch>\\d{2})(?<prerelease>[a-zA-Z]?)-(?<build>\\d+)\\.(?<revision>\\d+)$"
-        },
-        {
-          "matchPackageNames": ["net.minestom:minestom"],
-          "matchJsonata": [
-            "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
-          ],
-          "semanticCommitType": "feat",
-          "groupName": null
-        }
-      ]
+      "description": "Minestom: the letter suffix (a, b, ...) is parsed as a prerelease by the regex versioning, without this updates with a new date are dropped",
+      "matchPackageNames": ["net.minestom:minestom"],
+      "ignoreUnstable": false
+    },
+    {
+      "description": "Minestom: commit Minecraft version changes (e.g. -26.3 -> -26.4) as feat",
+      "matchPackageNames": ["net.minestom:minestom"],
+      "matchJsonata": [
+        "$substringAfter(currentValue, '-') != $substringAfter(newValue, '-')"
+      ],
+      "semanticCommitType": "feat",
+      "groupName": null
     }
   ]
 }
